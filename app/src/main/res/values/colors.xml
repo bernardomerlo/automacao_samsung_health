@@ -1,0 +1,10 @@
+<resources>
+    <color name="primary">#0B57D0</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="surface_bg">#F7F9FC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="log_bg">#111827</color>
+    <color name="log_text">#E5E7EB</color>
+    <color name="status_ok">#16A34A</color>
+    <color name="status_warn">#D97706</color>
+</resources>

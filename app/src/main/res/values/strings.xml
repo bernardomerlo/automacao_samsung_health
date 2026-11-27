@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">HealthSync</string>
+    <string name="subtitle">Sincroniza Sono e Exercícios do Samsung Health para sua API</string>
+    <string name="label_endpoint_url">URL do Endpoint (POST)</string>
+    <string name="hint_endpoint_url">https://sua-api.com/health/sync</string>
+    <string name="label_auth_header">Header de Autorização (opcional)</string>
+    <string name="hint_auth_header">Bearer seu-token (ou X-API-Key: valor)</string>
+    <string name="btn_request_permissions">Pedir Permissões Samsung Health</string>
+    <string name="btn_sync_now">Sincronizar Agora</string>
+    <string name="switch_periodic_sync">Sync periódico (a cada 1 hora)</string>
+    <string name="label_status_log">Status e último envio</string>
+    <string name="status_permissions_checking">Permissões: verificando...</string>
+    <string name="status_permissions_granted">Permissões Samsung Health: concedidas</string>
+    <string name="status_permissions_missing">Permissões Samsung Health: pendentes</string>
+    <string name="status_permissions_unavailable">Samsung Health indisponível neste dispositivo</string>
+    <string name="status_no_logs">Nenhuma sincronização executada ainda.</string>
+</resources>
