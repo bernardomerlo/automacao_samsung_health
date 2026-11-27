@@ -1,0 +1,1 @@
+# automacao_samsung_health
